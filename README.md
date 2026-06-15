@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-CASE881006MMNMNS01
+CASE881006MMNMNS01
